@@ -1,0 +1,32 @@
+.between{justify-content:space-between}.small{font-size:.85rem}
+.searchbar{margin-bottom:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;gap:3px;margin-bottom:12px;flex-wrap:wrap}
+.seg button{border:none;background:none;padding:7px 14px;border-radius:7px;color:var(--muted)}
+.seg button[aria-selected=true]{background:var(--accent);color:#fff}
+#form{gap:8px}#form input{flex:1;font-size:1.05rem;padding:11px 13px}
+.hints{margin-top:8px}
+.chips{gap:6px;margin-top:8px;flex-wrap:wrap}
+.chips button{font-size:.82rem;padding:5px 10px;border-radius:999px;color:var(--muted);font-family:ui-monospace,monospace}
+.chips button:hover{color:var(--text);border-color:var(--accent)}
+.thresh{margin-top:10px;gap:10px}.thresh input{width:180px}
+.status{margin:8px 2px 12px}
+.results{display:grid;gap:16px}
+.results.two{grid-template-columns:1fr}
+@media(min-width:900px){.results.two{grid-template-columns:1fr 1fr}}
+.col h3{font-size:.95rem;margin:0 0 8px;color:var(--muted);font-weight:600}
+.hit{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;cursor:pointer;color:inherit;font:inherit}
+.hit:hover{border-color:var(--accent)}
+.hit .t{font-weight:600;line-height:1.35}
+.hit .meta{display:flex;gap:10px;align-items:center;margin:4px 0 6px;font-size:.8rem;color:var(--muted)}
+.hit .bar{flex:0 0 70px;height:5px;border-radius:3px;background:var(--line);overflow:hidden}
+.hit .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.hit .s{font-size:.9rem;color:var(--muted);line-height:1.5}
+mark{background:rgba(91,140,255,.25);color:inherit;border-radius:3px;padding:0 2px}
+.both{color:var(--ok)}
+.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}
+.more{width:100%}
+dialog{max-width:760px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text);padding:22px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog h2{margin:10px 0 6px;font-size:1.2rem;line-height:1.35}
+dialog #docBody{line-height:1.65}
+.err{color:var(--bad)}

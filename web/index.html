@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Abstract Search · Shayan Noorullah</title>
+<meta name="description" content="Search 448 computer science research abstracts with a TF-IDF vector space model or Boolean queries, and compare the two side by side.">
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><div><h1>Research Abstract Search</h1><p>Two information retrieval models over <span id="ndocs">448</span> research abstracts: ranked search with TF-IDF and cosine similarity, and exact Boolean search.</p></div></header>
+
+  <section class="card searchbar">
+    <div class="seg" role="tablist" aria-label="Search model">
+      <button role="tab" data-mode="ranked" aria-selected="true">Ranked (VSM)</button>
+      <button role="tab" data-mode="boolean" aria-selected="false">Boolean</button>
+      <button role="tab" data-mode="compare" aria-selected="false">Compare both</button>
+    </div>
+    <form id="form" class="row"><input id="q" type="search" placeholder="Search abstracts…" autocomplete="off" aria-label="Search query"><button class="primary">Search</button></form>
+    <div class="row hints"><span class="muted small" id="help"></span></div>
+    <div class="row chips" id="examples"></div>
+    <div class="row thresh" id="threshRow"><label class="muted small" for="th">Minimum similarity</label><input type="range" id="th" min="0" max="0.3" step="0.01" value="0.05"><span id="thv" class="small">0.05</span></div>
+  </section>
+
+  <div id="status" class="muted small status">Loading the index…</div>
+  <div id="results" class="results"></div>
+
+  <footer class="foot"><span>Shayan Noorullah</span><a href="https://github.com/ShayanNoorullah/VSM-RETRIEVAL-MODEL">Vector space model on GitHub</a><a href="https://github.com/ShayanNoorullah/IR-BOOLEAN-RETIEVAL-MODEL">Boolean model on GitHub</a><a href="https://shayannoorullah.tech">shayannoorullah.tech</a></footer>
+</div>
+<dialog id="doc"><article><header class="row between"><span class="badge" id="docId"></span><button id="close" aria-label="Close">✕</button></header><h2 id="docTitle"></h2><p class="muted small" id="docKw"></p><p id="docBody"></p></article></dialog>
+<script src="engine.js"></script><script src="app.js"></script>
+</body>
+</html>
